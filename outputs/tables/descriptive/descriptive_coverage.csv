@@ -1,0 +1,6 @@
+Bloque,Variables disponibles,Observaciones completas,Observaciones totales del panel,Cobertura %,Firmas con al menos una observación,Meses con al menos una observación
+Variable dependiente / spreads,OAS promedio,28701,28701,100.0,271,132
+Macrofinancieras,"Tasa de política monetaria, Pendiente 10Y--2Y, Volatilidad agregada del mercado de tasas",28701,28701,100.0,271,132
+Firm-level / deuda / fundamentals,"Apalancamiento, Tamaño, Caja sobre activos, Ratio corriente, Cobertura de intereses, Madurez residual promedio, Riesgo de rollover a 12 meses, Volatilidad idiosincrática del equity, Poder de mercado",13969,28701,48.67,271,132
+Shocks agregados,"Retorno agregado del mercado, Nivel del factor agregado de crédito, Pendiente del factor agregado de crédito",28574,28701,99.56,271,132
+Interacciones,"Retorno agregado del mercado × apalancamiento, Retorno agregado del mercado × poder de mercado, Nivel del factor agregado de crédito × riesgo de rollover, Nivel del factor agregado de crédito × poder de mercado",15716,28701,54.76,270,132
